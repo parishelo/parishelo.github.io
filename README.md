@@ -1,6 +1,3 @@
-# parishelo.github.io
+# Helo's Portfolio Website
 
-
-
-
-Portfolio
+This is my personal portfolio website. Web design adapted from Rayk Kretzschmar. 
